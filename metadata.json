@@ -1,0 +1,6 @@
+{
+  "name": "El Psicólogo del Software",
+  "description": "Portfolio arquitectónico de soluciones operativas a medida: Replicador Multicuenta de Mercado Libre, POS Internacional Unificado y aplicaciones reales para eliminar cuellos de botella empresariales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
